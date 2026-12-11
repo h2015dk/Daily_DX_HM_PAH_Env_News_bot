@@ -1,0 +1,64 @@
+name: 每日污染物新聞推播
+
+on:
+  # 備援排程：UTC 02:30 = 臺灣 10:30（GitHub 排程常延遲，主觸發建議用 cron-job.org 在 10:00 打 workflow_dispatch）
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "只產生 flex.json，不推播"
+        type: boolean
+        default: false
+      force:
+        description: "今天已推過仍強制再推"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pollutant-news
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 執行新聞機器人
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          LINE_TO: ${{ secrets.LINE_TO }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          python news_bot.py $ARGS
+
+      - name: 上傳 flex.json（除錯用）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: flex-json
+          path: output/flex.json
+          if-no-files-found: ignore
+
+      - name: 回存推播紀錄（避免隔天重複）
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add data/history.json
+          git diff --cached --quiet || (git commit -m "update news history $(TZ=Asia/Taipei date +%F)" && git push)

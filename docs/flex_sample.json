@@ -1,0 +1,499 @@
+{
+ "type": "flex",
+ "altText": "12/11 戴奧辛／重金屬／PAHs 新聞：國外 3 則、國內 2 則",
+ "contents": {
+  "type": "carousel",
+  "contents": [
+   {
+    "type": "bubble",
+    "size": "mega",
+    "header": {
+     "type": "box",
+     "layout": "horizontal",
+     "backgroundColor": "#C0392B",
+     "paddingAll": "12px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "國外 1",
+       "color": "#FFFFFF",
+       "weight": "bold",
+       "size": "sm",
+       "flex": 0
+      },
+      {
+       "type": "text",
+       "text": "焚化爐／鋼鐵業",
+       "color": "#FFFFFF",
+       "size": "sm",
+       "align": "end"
+      }
+     ]
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "contents": [
+      {
+       "type": "text",
+       "text": "中文:EU publishes revised BREF for waste incineration",
+       "weight": "bold",
+       "size": "md",
+       "wrap": true,
+       "maxLines": 3
+      },
+      {
+       "type": "text",
+       "text": "Reuters · 2026-12-11",
+       "size": "xxs",
+       "color": "#888888",
+       "wrap": true
+      },
+      {
+       "type": "separator"
+      },
+      {
+       "type": "text",
+       "text": "此新聞為何被挑選",
+       "size": "xs",
+       "color": "#C0392B",
+       "weight": "bold"
+      },
+      {
+       "type": "text",
+       "text": "可供排放標準研修參考可供排放標準研修參考可供排放標準研修參考",
+       "size": "sm",
+       "wrap": true,
+       "color": "#333333"
+      },
+      {
+       "type": "text",
+       "text": "新聞摘要",
+       "size": "xs",
+       "color": "#C0392B",
+       "weight": "bold",
+       "margin": "lg"
+      },
+      {
+       "type": "text",
+       "text": "摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容",
+       "size": "sm",
+       "wrap": true,
+       "color": "#333333"
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "contents": [
+      {
+       "type": "button",
+       "style": "primary",
+       "color": "#C0392B",
+       "height": "sm",
+       "action": {
+        "type": "uri",
+        "label": "新聞連結",
+        "uri": "https://example.com/7259513616676010932"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "header": {
+     "type": "box",
+     "layout": "horizontal",
+     "backgroundColor": "#C0392B",
+     "paddingAll": "12px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "國外 2",
+       "color": "#FFFFFF",
+       "weight": "bold",
+       "size": "sm",
+       "flex": 0
+      },
+      {
+       "type": "text",
+       "text": "焚化爐／鋼鐵業",
+       "color": "#FFFFFF",
+       "size": "sm",
+       "align": "end"
+      }
+     ]
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "contents": [
+      {
+       "type": "text",
+       "text": "中文:EPA finalizes mercury rule for steel sinter plants",
+       "weight": "bold",
+       "size": "md",
+       "wrap": true,
+       "maxLines": 3
+      },
+      {
+       "type": "text",
+       "text": "AP · 2026-12-10",
+       "size": "xxs",
+       "color": "#888888",
+       "wrap": true
+      },
+      {
+       "type": "separator"
+      },
+      {
+       "type": "text",
+       "text": "此新聞為何被挑選",
+       "size": "xs",
+       "color": "#C0392B",
+       "weight": "bold"
+      },
+      {
+       "type": "text",
+       "text": "可供排放標準研修參考可供排放標準研修參考可供排放標準研修參考",
+       "size": "sm",
+       "wrap": true,
+       "color": "#333333"
+      },
+      {
+       "type": "text",
+       "text": "新聞摘要",
+       "size": "xs",
+       "color": "#C0392B",
+       "weight": "bold",
+       "margin": "lg"
+      },
+      {
+       "type": "text",
+       "text": "摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容",
+       "size": "sm",
+       "wrap": true,
+       "color": "#333333"
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "contents": [
+      {
+       "type": "button",
+       "style": "primary",
+       "color": "#C0392B",
+       "height": "sm",
+       "action": {
+        "type": "uri",
+        "label": "新聞連結",
+        "uri": "https://example.com/437006033452770628"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "header": {
+     "type": "box",
+     "layout": "horizontal",
+     "backgroundColor": "#D35400",
+     "paddingAll": "12px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "國外 3",
+       "color": "#FFFFFF",
+       "weight": "bold",
+       "size": "sm",
+       "flex": 0
+      },
+      {
+       "type": "text",
+       "text": "意外事故",
+       "color": "#FFFFFF",
+       "size": "sm",
+       "align": "end"
+      }
+     ]
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "contents": [
+      {
+       "type": "text",
+       "text": "中文:Fire at smelter releases lead, cadmium",
+       "weight": "bold",
+       "size": "md",
+       "wrap": true,
+       "maxLines": 3
+      },
+      {
+       "type": "text",
+       "text": "BBC · 2026-12-10",
+       "size": "xxs",
+       "color": "#888888",
+       "wrap": true
+      },
+      {
+       "type": "separator"
+      },
+      {
+       "type": "text",
+       "text": "此新聞為何被挑選",
+       "size": "xs",
+       "color": "#D35400",
+       "weight": "bold"
+      },
+      {
+       "type": "text",
+       "text": "可供排放標準研修參考可供排放標準研修參考可供排放標準研修參考",
+       "size": "sm",
+       "wrap": true,
+       "color": "#333333"
+      },
+      {
+       "type": "text",
+       "text": "新聞摘要",
+       "size": "xs",
+       "color": "#D35400",
+       "weight": "bold",
+       "margin": "lg"
+      },
+      {
+       "type": "text",
+       "text": "摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容",
+       "size": "sm",
+       "wrap": true,
+       "color": "#333333"
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "contents": [
+      {
+       "type": "button",
+       "style": "primary",
+       "color": "#D35400",
+       "height": "sm",
+       "action": {
+        "type": "uri",
+        "label": "新聞連結",
+        "uri": "https://example.com/3513603046354552778"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "header": {
+     "type": "box",
+     "layout": "horizontal",
+     "backgroundColor": "#C0392B",
+     "paddingAll": "12px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "國內 1",
+       "color": "#FFFFFF",
+       "weight": "bold",
+       "size": "sm",
+       "flex": 0
+      },
+      {
+       "type": "text",
+       "text": "焚化爐／鋼鐵業",
+       "color": "#FFFFFF",
+       "size": "sm",
+       "align": "end"
+      }
+     ]
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "contents": [
+      {
+       "type": "text",
+       "text": "中文:某焚化廠戴奧辛檢測超標 環保局要求改善",
+       "weight": "bold",
+       "size": "md",
+       "wrap": true,
+       "maxLines": 3
+      },
+      {
+       "type": "text",
+       "text": "聯合報 · 2026-12-11",
+       "size": "xxs",
+       "color": "#888888",
+       "wrap": true
+      },
+      {
+       "type": "separator"
+      },
+      {
+       "type": "text",
+       "text": "此新聞為何被挑選",
+       "size": "xs",
+       "color": "#C0392B",
+       "weight": "bold"
+      },
+      {
+       "type": "text",
+       "text": "可供排放標準研修參考可供排放標準研修參考可供排放標準研修參考",
+       "size": "sm",
+       "wrap": true,
+       "color": "#333333"
+      },
+      {
+       "type": "text",
+       "text": "新聞摘要",
+       "size": "xs",
+       "color": "#C0392B",
+       "weight": "bold",
+       "margin": "lg"
+      },
+      {
+       "type": "text",
+       "text": "摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容",
+       "size": "sm",
+       "wrap": true,
+       "color": "#333333"
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "contents": [
+      {
+       "type": "button",
+       "style": "primary",
+       "color": "#C0392B",
+       "height": "sm",
+       "action": {
+        "type": "uri",
+        "label": "新聞連結",
+        "uri": "https://example.com/5002147718047189318"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "header": {
+     "type": "box",
+     "layout": "horizontal",
+     "backgroundColor": "#1F618D",
+     "paddingAll": "12px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "國內 2",
+       "color": "#FFFFFF",
+       "weight": "bold",
+       "size": "sm",
+       "flex": 0
+      },
+      {
+       "type": "text",
+       "text": "各國法規",
+       "color": "#FFFFFF",
+       "size": "sm",
+       "align": "end"
+      }
+     ]
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "contents": [
+      {
+       "type": "text",
+       "text": "中文:環境部預告修正鋼鐵業排放標準 加嚴重金屬",
+       "weight": "bold",
+       "size": "md",
+       "wrap": true,
+       "maxLines": 3
+      },
+      {
+       "type": "text",
+       "text": "中央社 · 2026-12-11",
+       "size": "xxs",
+       "color": "#888888",
+       "wrap": true
+      },
+      {
+       "type": "separator"
+      },
+      {
+       "type": "text",
+       "text": "此新聞為何被挑選",
+       "size": "xs",
+       "color": "#1F618D",
+       "weight": "bold"
+      },
+      {
+       "type": "text",
+       "text": "可供排放標準研修參考可供排放標準研修參考可供排放標準研修參考",
+       "size": "sm",
+       "wrap": true,
+       "color": "#333333"
+      },
+      {
+       "type": "text",
+       "text": "新聞摘要",
+       "size": "xs",
+       "color": "#1F618D",
+       "weight": "bold",
+       "margin": "lg"
+      },
+      {
+       "type": "text",
+       "text": "摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容摘要內容",
+       "size": "sm",
+       "wrap": true,
+       "color": "#333333"
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "contents": [
+      {
+       "type": "button",
+       "style": "primary",
+       "color": "#1F618D",
+       "height": "sm",
+       "action": {
+        "type": "uri",
+        "label": "新聞連結",
+        "uri": "https://example.com/6019997870133435024"
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
