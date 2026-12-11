@@ -4,9 +4,9 @@
 流程：
   1. 從 Google News RSS、Bing News RSS 抓國內（繁中）與國外（英文）候選新聞
   2. 去重、排除已推播過的新聞、用關鍵字預篩
-  3. Claude 第一階段：判斷是否真的與戴奧辛／重金屬／PAHs 有關、國內或國外、優先類別、相關分數
+  3. LLM 第一階段：判斷是否真的與戴奧辛／重金屬／PAHs 有關、國內或國外、優先類別、相關分數
   4. 每區取前幾名抓全文
-  5. Claude 第二階段：依全文再確認相關性，寫「為何挑選」與「摘要」
+  5. LLM 第二階段：依全文再確認相關性，寫「為何挑選」與「摘要」
   6. 國內、國外各取 3 則，組成 1 則 Flex Message（carousel，6 個框）推播到 LINE
   7. 記錄已推播新聞，避免隔天重複
 
@@ -35,6 +35,7 @@ import feedparser
 import requests
 
 import config
+import llm
 
 TZ = ZoneInfo("Asia/Taipei")
 ROOT = Path(__file__).resolve().parent
@@ -199,43 +200,8 @@ def filter_candidates(items: list[dict], history: dict, days: int) -> list[dict]
 
 
 # ═════════════════════════════════════════════════════════
-# 3. Claude API
+# 3. LLM（Gemini／Groq／Claude，見 llm.py）
 # ═════════════════════════════════════════════════════════
-def call_claude(system: str, user: str, max_tokens: int = 8000) -> str:
-    key = os.environ["ANTHROPIC_API_KEY"]
-    model = os.environ.get("ANTHROPIC_MODEL") or config.DEFAULT_MODEL
-    body = {
-        "model": model,
-        "max_tokens": max_tokens,
-        "system": system,
-        "messages": [{"role": "user", "content": user}],
-    }
-    headers = {
-        "x-api-key": key,
-        "anthropic-version": "2023-06-01",
-        "content-type": "application/json",
-    }
-    last_err = None
-    for attempt in range(4):
-        try:
-            r = requests.post(
-                "https://api.anthropic.com/v1/messages",
-                headers=headers,
-                json=body,
-                timeout=180,
-            )
-            if r.status_code in (429, 500, 502, 503, 529):
-                raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]}")
-            r.raise_for_status()
-            data = r.json()
-            return "".join(b.get("text", "") for b in data["content"] if b["type"] == "text")
-        except Exception as e:
-            last_err = e
-            log(f"  Claude API 第 {attempt + 1} 次失敗：{e}")
-            time.sleep(5 * (attempt + 1))
-    raise RuntimeError(f"Claude API 失敗：{last_err}")
-
-
 def parse_json(text: str):
     text = text.strip()
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
@@ -243,7 +209,10 @@ def parse_json(text: str):
     if start < 0:
         raise ValueError(f"回應中找不到 JSON：{text[:200]}")
     end = max(text.rfind("]"), text.rfind("}"))
-    return json.loads(text[start : end + 1])
+    data = json.loads(text[start : end + 1])
+    if isinstance(data, dict):
+        data = next((v for v in data.values() if isinstance(v, list)), [data])
+    return data
 
 
 CATEGORY_RUBRIC = "\n".join(f"{k}. {v}" for k, v in config.CATEGORIES.items())
@@ -274,7 +243,21 @@ STAGE2_SYSTEM = f"""你是臺灣環境部大氣環境司委辦計畫的新聞分
 只輸出 JSON 陣列，不要任何其他文字。"""
 
 
+def _batches(items: list, size: int):
+    for i in range(0, len(items), size):
+        if i:
+            time.sleep(llm.settings()["pause"])
+        yield items[i : i + size]
+
+
 def stage1_classify(cands: list[dict]) -> dict[str, dict]:
+    out: dict[str, dict] = {}
+    for chunk in _batches(cands, llm.settings()["stage1_batch"]):
+        out.update(_stage1_chunk(chunk))
+    return out
+
+
+def _stage1_chunk(cands: list[dict]) -> dict[str, dict]:
     lines = []
     for c in cands:
         date = c["published"].strftime("%Y-%m-%d") if c["published"] else "未知"
@@ -290,7 +273,7 @@ def stage1_classify(cands: list[dict]) -> dict[str, dict]:
         '[{"id":"c0","relevant":true,"region":"domestic","category":1,"score":4}, ...]\n\n'
         + "\n".join(lines)
     )
-    res = parse_json(call_claude(STAGE1_SYSTEM, user))
+    res = parse_json(llm.call_llm(STAGE1_SYSTEM, user))
     return {r["id"]: r for r in res if isinstance(r, dict) and "id" in r}
 
 
@@ -315,22 +298,30 @@ def fetch_article(url: str) -> tuple[str, str]:
 
 
 def stage2_write(cands: list[dict]) -> dict[str, dict]:
+    out: dict[str, dict] = {}
+    for chunk in _batches(cands, llm.settings()["stage2_batch"]):
+        out.update(_stage2_chunk(chunk))
+    return out
+
+
+def _stage2_chunk(cands: list[dict]) -> dict[str, dict]:
+    limit = llm.settings()["article_chars"]
     blocks = []
     for c in cands:
         body = c.get("fulltext") or c["snippet"] or "（無全文）"
         blocks.append(
             f"### id={c['id']}\n標題：{c['title']}\n來源：{c['source']}\n"
-            f"日期：{c['published']:%Y-%m-%d}\n內容：\n{body[:config.MAX_ARTICLE_CHARS]}"
+            f"日期：{c['published']:%Y-%m-%d}\n內容：\n{body[:limit]}"
             if c["published"] else
             f"### id={c['id']}\n標題：{c['title']}\n來源：{c['source']}\n"
-            f"內容：\n{body[:config.MAX_ARTICLE_CHARS]}"
+            f"內容：\n{body[:limit]}"
         )
     user = (
         "輸出格式：\n"
         '[{"id":"c0","relevant":true,"category":1,"title_zh":"...","reason":"...",'
         '"summary":"...","event_key":"..."}, ...]\n\n' + "\n\n".join(blocks)
     )
-    res = parse_json(call_claude(STAGE2_SYSTEM, user, max_tokens=12000))
+    res = parse_json(llm.call_llm(STAGE2_SYSTEM, user, max_tokens=12000))
     return {r["id"]: r for r in res if isinstance(r, dict) and "id" in r}
 
 
@@ -345,7 +336,7 @@ def rank_key(c: dict):
 def select_news(cands: list[dict]) -> dict[str, list[dict]]:
     # 第一階段
     batch = cands[: config.MAX_CANDIDATES_TO_LLM]
-    log(f"Claude 第一階段分類 {len(batch)} 則…")
+    log(f"{llm.provider_name()}（{llm.model_name()}）第一階段分類 {len(batch)} 則…")
     s1 = stage1_classify(batch)
     for c in batch:
         r = s1.get(c["id"], {})
@@ -371,7 +362,7 @@ def select_news(cands: list[dict]) -> dict[str, list[dict]]:
         c["fulltext"] = text
 
     # 第二階段
-    log("Claude 第二階段撰寫摘要…")
+    log(f"{llm.provider_name()} 第二階段撰寫摘要…")
     s2 = stage2_write(shortlist)
     finals = []
     for c in shortlist:

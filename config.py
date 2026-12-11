@@ -95,6 +95,5 @@ PREFILTER_KEYWORDS = [
     "industrial emissions", "mact", "hazardous air pollutant",
 ]
 
-# ── Claude API ───────────────────────────────────────────
-DEFAULT_MODEL = "claude-sonnet-5-5"   # 可用環境變數 ANTHROPIC_MODEL 覆蓋
-MAX_ARTICLE_CHARS = 3500              # 每篇全文送入 Claude 的上限字數
+# ── LLM ──────────────────────────────────────────────────
+# 供應商、模型、批次大小在 llm.py 與環境變數 LLM_PROVIDER / LLM_MODEL 設定
