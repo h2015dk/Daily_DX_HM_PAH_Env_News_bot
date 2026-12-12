@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-12",
+ "last_sent_date": "2026-12-13",
  "sent": [
   {
    "date": "2026-12-11",
@@ -78,6 +78,30 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWFJZLVE5RUxDSUVzelZUNzR1eWRtNU5qb3dnX2RvRG81Um9pcGZVYzA0a2lfcWlVYl9sUFVVQXUxdGdkR0F5NExHTmc0bzU3R2szR0phWG1PREw4akd6aklNT3NRYld2V2tWZGJ6cEVJV2ctblg1aVVFLXZ1Y0JuTG9NcjhnM0pDQ3pwZk12UnFwbFU?oc=5",
    "title": "Study finds arsenic in soil and rice",
    "event_key": "研究指土壤稻米含砷"
+  },
+  {
+   "date": "2026-12-13",
+   "url": "https://www.mirrormedia.mg/story/20261204fin001",
+   "title": "財經時事／價格翻倍還買不到 沙拉油荒掀全台外食漲價風暴",
+   "event_key": "中聯油脂苯駢芘停工荒"
+  },
+  {
+   "date": "2026-12-13",
+   "url": "https://news.tvbs.com.tw/health/4056001",
+   "title": "吃魚怕重金屬？醫師揭4大防毒守則 「巴掌魚」名單曝光",
+   "event_key": "吃魚防戴奧辛重金屬"
+  },
+  {
+   "date": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5faVdMc1lFdm1RbW1FQzVaSWdRRGYxSk9nd2UzQkVYV25HVThFNHpud0Zoa0lOSUF3azRnYmRYaDFxMk9VQmdrWkdvMlBOQllMRjdpTFR6dk0?oc=5",
+   "title": "空氣中含苯駢芘實際戶外採樣- 熱線追蹤",
+   "event_key": "戶外空品採樣苯駢芘"
+  },
+  {
+   "date": "2026-12-13",
+   "url": "https://www.dtnext.in/news/chennai/kodungaiyur-incinerator-councillors-urge-cm-vijay-to-scrap-2100-tonne-waste-to-energy-project",
+   "title": "Kodungaiyur incinerator: Councillors urge CM Vijay to scrap 2,100-tonne waste-to-energy project",
+   "event_key": "清奈垃圾發電廠撤案爭議"
   }
  ]
 }
