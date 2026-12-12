@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-11",
+ "last_sent_date": "2026-12-12",
  "sent": [
   {
    "date": "2026-12-11",
@@ -42,6 +42,42 @@
    "url": "https://theconversation.com/lead-levels-in-the-blood-of-port-pirie-children-are-rising-any-smelter-bailout-must-tackle-this-issue-298357",
    "title": "Lead levels in the blood of Port Pirie children are rising. Any smelter bailout must tackle this issue",
    "event_key": "皮里港鉛冶煉廠污染爭議"
+  },
+  {
+   "date": "2026-12-12",
+   "url": "https://www.ctee.com.tw/news/20261209701615-430503",
+   "title": "砸4.2億引進德國氣送 台塑化870度鍋爐發電效率多2.64倍",
+   "event_key": "台塑化引進SRF氣送設備"
+  },
+  {
+   "date": "2026-12-12",
+   "url": "https://tw.news.yahoo.com/%E5%90%83%E5%88%B0-%E8%87%B4%E7%99%8C%E6%B2%B9%E5%93%81-%E6%9C%83%E5%BE%97%E7%99%8C%E7%97%87%E5%97%8E-%E5%B0%88%E5%AE%B6%E8%A7%A3%E6%9E%90%E8%8B%AF%E9%A7%A2%E8%8A%98%E9%A2%A8%E9%9A%AA%E8%88%87%E6%B2%B9%E5%93%81%E5%AE%89%E5%85%A8%E7%9C%9F%E7%9B%B8-003232358.html",
+   "title": "吃到「致癌油品」會得癌症嗎？專家解析苯駢芘風險與油品安全真相",
+   "event_key": "專家解析油品苯駢芘風險"
+  },
+  {
+   "date": "2026-12-12",
+   "url": "https://www.chinatimes.com/realtimenews/20261208003616-260405",
+   "title": "說好防滲卻見破洞！烏山頭水庫保護區外掩埋案再爆重金屬污染疑慮",
+   "event_key": "原永揚場址廢土重金屬疑慮"
+  },
+  {
+   "date": "2026-12-12",
+   "url": "https://www.soundofhope.org/post/952164?lang=b5",
+   "title": "馬州一社區中心鉛污染超標 兒童慈善機構被迫搬遷",
+   "event_key": "美社區中心裝修鉛粉塵超標"
+  },
+  {
+   "date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FMVVCQ0VWNXNpVFhETWhmM0twX0VNNklvWkppTlM1RG1HVkpXdlcxMUlYQ0dhTDlTZTUtVUg0OXBiNFNHTEszT2tRZlQwLWluR1RXUXA5eWN5X2U2VVIwZ2tR?oc=5",
+   "title": "Dec 11 report finds no excess heavy metals in Mae Klong and local mackerel",
+   "event_key": "泰國美功河重金屬檢測合格"
+  },
+  {
+   "date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWFJZLVE5RUxDSUVzelZUNzR1eWRtNU5qb3dnX2RvRG81Um9pcGZVYzA0a2lfcWlVYl9sUFVVQXUxdGdkR0F5NExHTmc0bzU3R2szR0phWG1PREw4akd6aklNT3NRYld2V2tWZGJ6cEVJV2ctblg1aVVFLXZ1Y0JuTG9NcjhnM0pDQ3pwZk12UnFwbFU?oc=5",
+   "title": "Study finds arsenic in soil and rice",
+   "event_key": "研究指土壤稻米含砷"
   }
  ]
 }
