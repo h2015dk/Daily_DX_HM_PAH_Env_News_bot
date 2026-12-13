@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-13",
+ "last_sent_date": "2026-12-14",
  "sent": [
   {
    "date": "2026-12-11",
@@ -102,6 +102,12 @@
    "url": "https://www.dtnext.in/news/chennai/kodungaiyur-incinerator-councillors-urge-cm-vijay-to-scrap-2100-tonne-waste-to-energy-project",
    "title": "Kodungaiyur incinerator: Councillors urge CM Vijay to scrap 2,100-tonne waste-to-energy project",
    "event_key": "清奈垃圾發電廠撤案爭議"
+  },
+  {
+   "date": "2026-12-14",
+   "url": "https://tw.news.yahoo.com/%E5%8F%B0%E6%9D%B1-%E7%84%9A%E5%8C%96%E5%BB%A0%E6%8E%92%E6%94%BE%E8%B6%85%E6%A8%99-%E8%AD%B0%E5%93%A1%E4%BF%83%E6%AA%A2%E4%BF%AE-201000864.html",
+   "title": "台東 焚化廠排放超標 議員促檢修",
+   "event_key": "台東焚化廠排放超標"
   }
  ]
 }
