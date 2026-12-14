@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-14",
+ "last_sent_date": "2026-12-15",
  "sent": [
   {
    "date": "2026-12-11",
@@ -108,6 +108,18 @@
    "url": "https://tw.news.yahoo.com/%E5%8F%B0%E6%9D%B1-%E7%84%9A%E5%8C%96%E5%BB%A0%E6%8E%92%E6%94%BE%E8%B6%85%E6%A8%99-%E8%AD%B0%E5%93%A1%E4%BF%83%E6%AA%A2%E4%BF%AE-201000864.html",
    "title": "台東 焚化廠排放超標 議員促檢修",
    "event_key": "台東焚化廠排放超標"
+  },
+  {
+   "date": "2026-12-15",
+   "url": "https://e-info.org.tw/node/244199",
+   "title": "花蓮檢出10例野生動物狂犬病陽性、日本獼猴寶寶Panchi驟逝、英國再發五張離岸碳封存新執照",
+   "event_key": "台東焚化廠排放超標"
+  },
+  {
+   "date": "2026-12-15",
+   "url": "https://www.independent.com.mt/articles/2026-12-13/business-news/Incineration-myths-and-facts-6736295453",
+   "title": "Incineration myths and facts",
+   "event_key": "焚化迷思與事實探討"
   }
  ]
 }
