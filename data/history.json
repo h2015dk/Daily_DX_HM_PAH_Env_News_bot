@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-15",
+ "last_sent_date": "2026-12-16",
  "sent": [
   {
    "date": "2026-12-11",
@@ -120,6 +120,42 @@
    "url": "https://www.independent.com.mt/articles/2026-12-13/business-news/Incineration-myths-and-facts-6736295453",
    "title": "Incineration myths and facts",
    "event_key": "焚化迷思與事實探討"
+  },
+  {
+   "date": "2026-12-16",
+   "url": "https://health.tvbs.com.tw/medical/368128",
+   "title": "標榜天然、專櫃全破功！口紅全數驗出重金屬 醫示警：缺「2營養」小腸吸鉛率暴衝",
+   "event_key": "口紅檢驗出鉛重金屬"
+  },
+  {
+   "date": "2026-12-16",
+   "url": "https://www.knews.com.tw/news/0086C68FEDC36E24041F7246A1A4C536",
+   "title": "記者 林芳如, 賴昀岫",
+   "event_key": "中聯沙拉油苯駢芘超標案"
+  },
+  {
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0ydUdlWnE2Unc0TVdPc0huMkxVTzVkVUhPQVdJYVlnMkh0YmU5NFpwRjVqUzdzZ0JvU0ZNRkhMczdqQ1hVRFBTZtIBTEFVX3lxTE0tbU1RQ1gtY1lhM01fVmRtVVJPX1BWaUlqQXFCYU5qYk1YekJzT1A5X0xVR0JoTm5taUVaX0VMUnNZUDJMcndEckxwWTQ?oc=5",
+   "title": "原料中國！「百年堂冷壓黃金苦茶油」苯駢芘超標3倍 食藥署：產線全停工",
+   "event_key": "苦茶油苯駢芘超標停工"
+  },
+  {
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlMmFZNnU1eHQ3WTVfbjBzMmdWd1V1YmgtVDlzUzUydklUVnFlYmNvdlRkam9qS3JkcGZ3ZVFYQ1JuX2gxUUFhM3BzNDdWNDR3Y3ZTZXRVUU1zUGpEUWhqRg?oc=5",
+   "title": "Mercury and Air Toxics Standards (MATS): Regulatory Developments and Presidential Exemptions",
+   "event_key": "美國MATS法規動態"
+  },
+  {
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdU5GTzhUWXdMV1BOTzRQNHBqSmxYZW5BSTFpTFEzcGVpQ0YyTmdoOWlra2ZtQkZIQnFqeFlpNGM3Y0hqeVpjZlNQN2p0NEpSLWp3WTB1NFVNdDQxOHZPOEtscWUwQ1VLd3BaVndOVm12SFY5a1Q1Ul8zNmZKSWpFM2xsc1hESDJjdUR6TmhXWFFtOEZ3?oc=5",
+   "title": "​市政署月杪辦新修改《食品中重金屬污染物最高限量》標準講解會",
+   "event_key": "澳門辦重金屬標準說明會"
+  },
+  {
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb3BlVHpGTURyQ0lPWW82bHZFRHB5LU9scEVQLWMtYURxdWZNRUxMZHFSbV9keWZZTHRTM0dhNXdXSlc4cUlITUQxcGQxa0trQ09HaXBVYmNJd1hkSWpVMjFveVMzVXA4dTJmNG5qY2tIUXNOSTdhRGw4WnNmeXAyZFZnb0tEOTNBNjFtVVA3R29PMDZQZm9BY3hzaGlSMHRLbTFWblZqeGlxa01sWDBhWVlFZzctTU9rdlNWZXhwNVFZdmQteFVOcWJmWWdoWWpsYlNxX2doTlRnSDROQVlzc2Rhcm9tTHpnNm1PQ1NfeHFVUmtrTmFyUjdIOXJVMkZOSy1FQWhjd2I1NXc?oc=5",
+   "title": "Baoding Launches Level I Emergency Response, Small Lead Alloy Plants Halt Production Amid Pollution Alert",
+   "event_key": "保定空污鉛廠停產"
   }
  ]
 }
