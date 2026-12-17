@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-16",
+ "last_sent_date": "2026-12-17",
  "sent": [
   {
    "date": "2026-12-11",
@@ -156,6 +156,42 @@
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb3BlVHpGTURyQ0lPWW82bHZFRHB5LU9scEVQLWMtYURxdWZNRUxMZHFSbV9keWZZTHRTM0dhNXdXSlc4cUlITUQxcGQxa0trQ09HaXBVYmNJd1hkSWpVMjFveVMzVXA4dTJmNG5qY2tIUXNOSTdhRGw4WnNmeXAyZFZnb0tEOTNBNjFtVVA3R29PMDZQZm9BY3hzaGlSMHRLbTFWblZqeGlxa01sWDBhWVlFZzctTU9rdlNWZXhwNVFZdmQteFVOcWJmWWdoWWpsYlNxX2doTlRnSDROQVlzc2Rhcm9tTHpnNm1PQ1NfeHFVUmtrTmFyUjdIOXJVMkZOSy1FQWhjd2I1NXc?oc=5",
    "title": "Baoding Launches Level I Emergency Response, Small Lead Alloy Plants Halt Production Amid Pollution Alert",
    "event_key": "保定空污鉛廠停產"
+  },
+  {
+   "date": "2026-12-17",
+   "url": "https://www.mnews.tw/story/mm-20261216-158pol-144527",
+   "title": "高雄空汙關鍵之一藏在鋼鐵業？",
+   "event_key": "高雄鋼鐵空污標準上路"
+  },
+  {
+   "date": "2026-12-17",
+   "url": "https://www.ctee.com.tw/news/20261214701826-430503",
+   "title": "鋼聯自結前11月稅前盈餘10.78億元 年增47.38％",
+   "event_key": "鋼聯前11月盈餘成長"
+  },
+  {
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zVjlFbUItNkQ1VkFwZ2tRd1RPSWFxYVBIQXh0dVpxNUU0eG9ETXNLbktMR0hPVzZUWTFLQ3RnNWZMQXRUTXJHaVpaYWVyRDVzTzdVS0FpWkRLNGY2?oc=5",
+   "title": "中聯油脂拚農曆年前復工徵才明列苯駢芘檢驗| 醫藥健康",
+   "event_key": "中聯油脂徵才檢驗苯駢芘"
+  },
+  {
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNME1Dd1FMUl9NYlVVT3RiTkUyV3R6U04zZG9adlhuQ1FtbURNRXZ2MlUtUy1zMDM4RUtxNHNpYzEzSW9KU3JjdnBtd3pBeFZySFg4THdta3Q1MGNSenJhSThjaWxnN0Z0X0RLMl9IOGFSMmNDRDM2Q3JzcWN2V2lIUVVQLWtiblNrdHFTLTNRc3MtNUNkNG0xNDJWQmRiYnF6R1M3bG5TYzMzVnRmc1BXcVNlNzFtV2h1TWRrYzN5ckRReGJicHRr?oc=5",
+   "title": "Pittsburgh City Council walks back request for U.S. Steel to revise plant emissions controls",
+   "event_key": "匹茲堡撤回美鋼排放案"
+  },
+  {
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONTczeXlwUVVVcU1ySWR4MGlTYlV4VFB3OWlZbXBnTzFHN3ZQamFDOUNBeHJTYlg5cUVHTjVkTTRQYUx3YTN4emxQT1JLQjNhaGNqejFwY3doYVhDazBpSDVmZm5QZ0FZampGZ0c2TngwTnpmbHNGQ2FGLUtKMEtuSmlHR012Z1BoQUQyX2FfaDR5WFgxeXNnTUd5QnJQTzFMeEtKTHNDTlJEeWZkVWFFODZFd0Z2cjlIOXZ2UklSRTV5V1QwY0RZUjE3Q252bmdDV09qMkhEc1RIcTQ?oc=5",
+   "title": "The Mercury Rule Lives To Fight Another Day: Vacatur Is Very Much Out Of Fashion",
+   "event_key": "美國汞排放法規爭訟"
+  },
+  {
+   "date": "2026-12-17",
+   "url": "https://www.miragenews.com/ice-cores-trace-montana-plants-toxic-metals-1793863/",
+   "title": "Ice Cores Trace Montana Plant's Toxic Metals Across North America",
+   "event_key": "冰芯追溯北美重金屬污染"
   }
  ]
 }
