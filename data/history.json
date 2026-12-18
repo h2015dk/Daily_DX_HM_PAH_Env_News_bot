@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-17",
+ "last_sent_date": "2026-12-18",
  "sent": [
   {
    "date": "2026-12-11",
@@ -192,6 +192,42 @@
    "url": "https://www.miragenews.com/ice-cores-trace-montana-plants-toxic-metals-1793863/",
    "title": "Ice Cores Trace Montana Plant's Toxic Metals Across North America",
    "event_key": "冰芯追溯北美重金屬污染"
+  },
+  {
+   "date": "2026-12-18",
+   "url": "https://www.ctee.com.tw/news/20261217702251-430503",
+   "title": "焚化飛灰資源化技術創新 多重逆流水洗結合水力分流與造粒回爐 打造節水減碳新模式",
+   "event_key": "焚化飛灰水洗造粒新技術"
+  },
+  {
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56d2plRE9BYkloLS1GelFwZm4zWGt5bHBkckdZNEl0b0JIX1ladWhsOHJwdmYxc3lwRmpJN21lb3k5U011d05oYnpQaw?oc=5",
+   "title": "海水流動也能幫忙淨水？清大研發壓電觸媒與重金屬感測",
+   "event_key": "清大研發重金屬感測技術"
+  },
+  {
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HWldnRDdaSXB4VmgxcnZOUGFtel9DZ3UwRVY0U0ZCdktqVndvOXZScjQtakhMNmtqTlRQLWZOMV9KUEpHX3lFeEFwOThJUDhCV3gtRHhjd2FvRTZ3SVRyUmY5XzZjZWVVNVhLdTVlb1JzajZYTk9neDFB?oc=5",
+   "title": "生物炭結合差異化灌溉管理，有助於降低稻米重金屬累積風險",
+   "event_key": "生物炭降低稻米重金屬"
+  },
+  {
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IQ0x0dURDMFpablFFam1iWjdWclo0QU5QYlhuMndIS04xYUZHWjkwLTlxRVVQTFBTNnV5dHFOVGJZYWh3eW1PekFsU3pEU3ZSeEpNNmg1ZWYxbTVqOXRmXw?oc=5",
+   "title": "​市政署聯同拱北海關合辦“澳門檢驗檢疫與《食品中重金屬污染物最高限量》法規更新宣講會”",
+   "event_key": "澳門重金屬限量法規宣講"
+  },
+  {
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FSFBNMXVjNFY4ZzFzOThGRWJXZVB1VzRkbVllejB0a25qeFhVbXNCaFh2SzF1TEQ3SjdqSlVIWXFHbmo1dS12dDlxSU5jQ2VoVW42aWhtZ0R0b2NUd2x4ZlpiT21IcnNhdFJxVHhULW9pUDN6U3Zka2d1WEs?oc=5",
+   "title": "UN Food Agency to Help Tackle Arsenic in Northern Rivers",
+   "event_key": "泰北河川砷污染事件"
+  },
+  {
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNeDVETkFDaHdCY3JZX0tmYkcxWVlNeWRtWi1UeWFLVDRUYVhrZGtpeU5YQVVLNzdoMkk2Yk9wOWlqSVlFbFNhNjh0S1FLSTBuYkNJcnpLdENxSGR4OVd1bTU1dnFVME45dEF4UmFKcnNFcG1icGdORkplZXI4VDRBNFkwN192QkxOMXZHdmNGdkxEZElTb1pybnhNY3NmcktrUTdOYkxncUFBN1Vwc05kdjM4N1Eyaklid2ZJMjVpbGszNjc2M0tfY3l1bmdnVEhQbUxIcmtzQms0S3lXbEU0eVQ4bGFCbUJoTkFHU040RV9mSDRucjV4ZHhEVlZKakVBcmZpR3JwVm1NTlpuOW51bmtqZHhBeEJLbDdCdGZ5NGlHSkx3YXZIcEp3?oc=5",
+   "title": "Seattle, Boeing sue Port over multi-million cleanup of arsenic-contaminated Duwamish River",
+   "event_key": "西雅圖杜瓦米許河砷清理訴訟"
   }
  ]
 }
