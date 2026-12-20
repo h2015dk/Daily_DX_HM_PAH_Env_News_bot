@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-19",
+ "last_sent_date": "2026-12-20",
  "sent": [
   {
    "date": "2026-12-11",
@@ -246,6 +246,42 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1heG4wdGJyLXB4MVo4TU5xaklJLVpkVjM0NVhGdkRVT2hMVllYSnJEOUtpV1NRanV1TktzZHA2OWR6RmNLQmhjYUJPSHBpRzlsMVpSVlZMVFA3V0szcXJtcHpIdW0?oc=5",
    "title": "討論牆 | 台中8年僅1次檢驗苯駢芘 石崇良：相較台南、高雄確實偏低",
    "event_key": "台中苯駢芘檢驗過低"
+  },
+  {
+   "date": "2026-12-20",
+   "url": "https://money.udn.com/money/story/5722/9948464",
+   "title": "飛灰變黃金 北科大攜手義守跨校突破 獲水洗與分流發明專利",
+   "event_key": "焚化飛灰水洗分流專利"
+  },
+  {
+   "date": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iWV9PSWZ0TDhPZGw4Y0ZXcjNXRFowdnhNSU9ONjhtZWQzQU9rR3hQM2ZwUUx5LUJ4RDFoc1Azb052R2NmLUtIT1hCaER5LXQxWWltUWhaZFZHbHhiVVU0RUlHYlM?oc=5",
+   "title": "討論牆 | 南市衛生局主動查出3件苦茶油苯駢芘超標 已要求下架並追蹤回收",
+   "event_key": "苦茶油苯駢芘超標"
+  },
+  {
+   "date": "2026-12-20",
+   "url": "https://news.pchome.com.tw/living/m00363/20261219/index-79763282056185363009.html",
+   "title": "中聯油脂獲准試產 驗證油全數轉非食用，何時能恢復供應還沒定",
+   "event_key": "中聯油脂苯駢芘復工"
+  },
+  {
+   "date": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzE5T1llUk40NGZZQ0RlV1N1d2YyZndlRDE3Z19fR0VnYklxOU82VWpleVNfbVFyTG9vQU9DTm9oZlU0TzlrZDcwTU9naWhBN1A5dmpXSnhqSTdYNTJHN2VPdU54U1htX2gwNmpZb2Q0UHhZaVNlTExmbTgtY256MzF6Rl9WdEtoWmZQTjJOV0pJVEMtWGIweV9DckRQaE1DelJhcF84MzFxWExwQjZJdkJRaTdRbDhMbHlz?oc=5",
+   "title": "What Comes Next For Mercury Emissions From Power Plants?",
+   "event_key": "電廠汞排放標準"
+  },
+  {
+   "date": "2026-12-20",
+   "url": "https://bioengineer.org/panama-bay-sediments-show-higher-cadmium-than-chame-bay/",
+   "title": "Panama Bay Sediments Show Higher Cadmium Than Chame Bay",
+   "event_key": "巴拿馬灣沉積物鎘調查"
+  },
+  {
+   "date": "2026-12-20",
+   "url": "https://bioengineer.org/winter-survey-found-low-molecular-weight-pahs-dominated-fayoum-raw-milk/",
+   "title": "Winter Survey Found Low-Molecular-Weight PAHs Dominated Fayoum Raw Milk",
+   "event_key": "埃及生乳PAHs調查"
   }
  ]
 }
