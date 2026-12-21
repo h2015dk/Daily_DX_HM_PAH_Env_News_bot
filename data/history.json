@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-21",
+ "last_sent_date": "2026-12-22",
  "sent": [
   {
    "date": "2026-12-11",
@@ -318,6 +318,30 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTZVBiVjBDWHJMU3Y3UHNkdDc4UEpGeENxU1hZSDlKSXRQdk5vNTZ2X2NxRDVqYl9IcV8tZy04TDd3aVV2Skk5dXczQXo0ZDNSdEx0V0ZYaVlTRnBsM0kyLTVvRm85Wkh4VkFxWWpfX1ZXekdpU3U1OVdEZDJvcGc?oc=5",
    "title": "Deputy PM in Chiang Rai as 300 Arsenic Test Kits Arrive",
    "event_key": "泰國清萊砷污染監測"
+  },
+  {
+   "date": "2026-12-22",
+   "url": "https://udn.com/news/story/7266/9952082",
+   "title": "各縣市自保 拒收外地廚餘",
+   "event_key": "各縣市拒收外地廚餘"
+  },
+  {
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EdkZSZElwaUQyUjNzZ0ViM0dtQVV3bGI2cDNESFhnbm4xTlVQVXNWeFVobGR6VnJ1cGVZUFBpUS04VmFGZTdV?oc=5",
+   "title": "獨家／「道路生鏽」疑用爐渣回填居民憂重金屬毒染農田| 生活",
+   "event_key": "爐渣回填疑染農田"
+  },
+  {
+   "date": "2026-12-22",
+   "url": "https://markets.businessinsider.com/news-release/2026/12/17/3423825/28124/en/global-steel-slag-valorisation-market-analysis-and-outlook-2026-2036-revenue-to-hit-31-10-billion-as-eaf-slag-carbonation-and-metal-recovery-drive-growth-m4jt4f",
+   "title": "Global Steel Slag Valorisation Market Analysis and Outlook, 2026-2036 | Revenue to Hit $31.10 Billion as EAF Slag, Carbonation, and Metal Recovery Drive Growth",
+   "event_key": "全球鋼渣資源化趨勢"
+  },
+  {
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXdUVWZfQllFRWd6cEphellGYWU4OVNSYzJCUzRFcE1KQXZTaFpjUDF0UWRQaTZwQ3JwY0JTYVNnQlhwTHItMUIwN1o2WGItaDVuSWVzdkxjNnE5R3hVZU1EdVFqX1FPcXNhS0pDb0NOQzE0QVFCV2I2YkNLUEVNNmluREN4Tkp4MWpneEVDTDFzZDg?oc=5",
+   "title": "美軍在艾奧瓦州引爆近5噸含鉛爆炸物",
+   "event_key": "美軍引爆含鉛爆炸物"
   }
  ]
 }
