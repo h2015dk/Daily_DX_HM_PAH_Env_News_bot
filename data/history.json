@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-22",
+ "last_sent_date": "2026-12-23",
  "sent": [
   {
    "date": "2026-12-11",
@@ -342,6 +342,36 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXdUVWZfQllFRWd6cEphellGYWU4OVNSYzJCUzRFcE1KQXZTaFpjUDF0UWRQaTZwQ3JwY0JTYVNnQlhwTHItMUIwN1o2WGItaDVuSWVzdkxjNnE5R3hVZU1EdVFqX1FPcXNhS0pDb0NOQzE0QVFCV2I2YkNLUEVNNmluREN4Tkp4MWpneEVDTDFzZDg?oc=5",
    "title": "美軍在艾奧瓦州引爆近5噸含鉛爆炸物",
    "event_key": "美軍引爆含鉛爆炸物"
+  },
+  {
+   "date": "2026-12-23",
+   "url": "https://tw.news.yahoo.com/%E7%84%9A%E5%8C%96%E9%A3%9B%E7%81%B0%E8%B3%87%E6%BA%90%E5%8C%96%E5%89%B5%E6%96%B0%E6%8A%80%E8%A1%93-%E6%89%93%E9%80%A0%E7%AF%80%E6%B0%B4%E6%B8%9B%E7%A2%B3%E6%96%B0%E6%A8%A1%E5%BC%8F-010803671.html",
+   "title": "焚化飛灰資源化創新技術 打造節水減碳新模式",
+   "event_key": "焚化飛灰資源化技術"
+  },
+  {
+   "date": "2026-12-23",
+   "url": "https://www.upmedia.mg/tw/focus/politics/277577",
+   "title": "中聯油脂停工近半年獲准復工 驗證期間油品全數不得供食用",
+   "event_key": "中聯油脂苯駢芘超標"
+  },
+  {
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0tib3JwVkszX3AxQVR5aHhWNHUyTVJuVm8zSDhYdk5kZTdQNmVYd05YV3lBeTQ0NVl0MUNUS2lOZW5EenF5ZDExam0tRXVENjlLMzY5Q3FfRlJmQXoxazcxOFVJTXNoSHRFemMtSmZQLWRDU3BXVUtxVmktV2tKdzJGUFlGN2ZCODg3LTNDbDBoOHo1T1Y1ZWhqdEVoMEdLdFVXMWJ1el92ak1JNE0wbER1Yw?oc=5",
+   "title": "India moves to phase out mercury-based thermometers and blood pressure monitors",
+   "event_key": "印度淘汰含汞醫材"
+  },
+  {
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2dQX19mbmcwdzdTYXVVMHF0eWVwbkI5RmtyZ0otenRyUHVPd2ZXaHF5T3FLN1VhOTVoRkdrWVpNXzRuWVR5cjZTSVlLemxQQWpnVGdZNkVrX2FvZnVMcngwQzNOU2xOTUtyMW9UUERfOElKM0l3SWRSOTY5UTBvTkhtb2Q4LVd0aG44ZTlDQ3Bta251cHVTR216NUNRZWk0cmprTDE3dHJBaWl3ckw4Mmp3?oc=5",
+   "title": "FDA Extends Comment Period on Proposed Cadmium Limits in Processed Baby Foods",
+   "event_key": "FDA嬰兒食品鎘限制"
+  },
+  {
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HaUNjeFV2S1hkclhlc0J4M29HWXNFb29SQWlhT29JYWVud2NQWnpGNW5JUkJNNXU3S2RmNXo0U0tLOWczdG9ycjhCd2RHc2RaRDA5UDE5UXU?oc=5",
+   "title": "Philippine and Japanese Civil Society Groups Renew Call on Sumitomo Metal Mining: Suspend Processing Operations Until Decade-Long Heavy Metal Water Pollution Is Resolved Amid Rio Tuba Nickel Mine Expansion in Palawan!",
+   "event_key": "環團促住友解決重金屬"
   }
  ]
 }
