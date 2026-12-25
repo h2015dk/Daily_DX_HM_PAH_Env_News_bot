@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-24",
+ "last_sent_date": "2026-12-25",
  "sent": [
   {
    "date": "2026-12-11",
@@ -408,6 +408,30 @@
    "url": "https://www.msn.com/en-in/food-and-drink/general/refrigerated-plastic-water-bottles-release-cancer-causing-dioxins-doctor-explains-what-latest-research-says-about-this/ar-AA2kaSXp",
    "title": "Refrigerated plastic water bottles release cancer-causing dioxins: Doctor explains what latest research says about this",
    "event_key": "塑膠瓶冷凍戴奧辛謠言澄清"
+  },
+  {
+   "date": "2026-12-25",
+   "url": "https://udn.com/news/story/7266/9961095",
+   "title": "環境部：最差每日仍有278噸廚餘進焚化爐 將輔導優先轉向民間再利用",
+   "event_key": "廚餘焚化戴奧辛檢測"
+  },
+  {
+   "date": "2026-12-25",
+   "url": "https://tw.news.yahoo.com/%E4%B8%AD%E8%81%AF%E6%B2%B9%E8%84%82%E7%8D%B2%E5%87%86%E5%BE%A9%E5%B7%A5-%E5%8F%B0%E4%B8%AD%E8%A1%9B%E7%94%9F%E5%B1%80-%E4%B8%8D%E7%AD%89%E6%96%BC%E7%AB%8B%E5%8D%B3%E4%B8%8A%E5%B8%82-121500930.html",
+   "title": "中聯油脂獲准復工！ 台中衛生局：不等於立即上市",
+   "event_key": "中聯油脂苯駢芘超標"
+  },
+  {
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV0lmeFNUd1ZkaWdydkFXclpFR3o0UHVNcmNIMFRPWTNDOVA1OGhtVGxCWFN1VVdzSk40YWxIbDh0RzliZlNMQmJfWERZMGhqVU55TkVmU1lBSExZT0F1MU02Tm1RZ1d1UGdjckRyVnp0ZmRsRHVsaUk3aG9KVm00dUs0RVFaRHRWTUE5Z1FWbVpKMXB2LXZQV0ExTWZsamZrVEd0US1yUTRmMVZvLTVUM2RhMWpTbm0tVU4zLWlpZ2plV0xiN3RmeF82R1J2czZkMkpDVTEyWV9FczdLQnZtQ0FydFUwOWRnNVE?oc=5",
+   "title": "CHINESE COMPANY FACES A MILLION-DINAR FINE: Zijin found guilty in final ruling over arsenic, mercury and lead pollution in Bor!",
+   "event_key": "紫金礦業重金屬污染判罰"
+  },
+  {
+   "date": "2026-12-25",
+   "url": "https://www.jdsupra.com/legalnews/beyond-the-smelter-the-lasting-5996864/",
+   "title": "Beyond the Smelter: The Lasting Consequences of Industrial Lead Contamination",
+   "event_key": "亞利桑那冶煉廠鉛污染"
   }
  ]
 }
