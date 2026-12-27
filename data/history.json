@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-25",
+ "last_sent_date": "2026-12-27",
  "sent": [
   {
    "date": "2026-12-11",
@@ -432,6 +432,42 @@
    "url": "https://www.jdsupra.com/legalnews/beyond-the-smelter-the-lasting-5996864/",
    "title": "Beyond the Smelter: The Lasting Consequences of Industrial Lead Contamination",
    "event_key": "亞利桑那冶煉廠鉛污染"
+  },
+  {
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qeklROXh4eDBSS091dDNrUzNCSHJ2THRZRW9IQlRtX1RvclQ5ZkpYeGU0aDI2a0swQUZ3ek1aR3Q0cDhCOVMwTHVhVWl2M2dYNUNsRlpaa194ODFYUUhqQUZsaTg?oc=5",
+   "title": "討論牆 | 【投書】中聯苯駢芘事件是「餿水油翻版」嗎？從檢驗科學看懂兩起食安事件的關鍵差異",
+   "event_key": "中聯苯駢芘投書"
+  },
+  {
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sSXUxMDZkMzZ5Wms0TndpYUllTHpldHUyaVpuZFFWX3Z2dUJKUWU1YTF1M3pJZGNQM0g4cHd4V2ZLeVRxdXB6bWY0TEExMm5wMW9IaFpKSjFCNTd2ck1ZX2lVaWNNc3JUVFo5VjJOcUsyOUZ0Ry0yTTZR?oc=5",
+   "title": "精準基因編輯降低稻米鎘含量，且不影響產量",
+   "event_key": "稻米基因編輯降鎘"
+  },
+  {
+   "date": "2026-12-27",
+   "url": "https://news.cts.com.tw/cna/local/202612/202612233115159.html",
+   "title": "丁香魚鎘限量調整 澎湖漁民盼改善產銷困境",
+   "event_key": "丁香魚鎘限量調整"
+  },
+  {
+   "date": "2026-12-27",
+   "url": "https://www.dawn.com/news/2053321/lawmakers-raise-concern-over-medical-waste-disposal-at-pims",
+   "title": "Lawmakers raise concern over medical waste disposal at Pims",
+   "event_key": "Pims焚化爐空污爭議"
+  },
+  {
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNXzdfV1F0MURvRlJCS0NkZnFaUWk4UlZoME9NMWtMSFJYSXZ4eFVLMW1GV0xFVExUeFVpVE9UZ3FFTEQ4eTUwcFlOMmlSX0tmVDlSNDhKV1JKNnZlY3RIMEdIUXdRbm44UnhZd1liSThRRklwcE5PZ3JVbjFiX1VuRTJ6V1NmaDk0WUhBekJqUkc?oc=5",
+   "title": "At 1292°F, waste tires could be turned into raw material for cleaner steelmaking",
+   "event_key": "廢輪胎煉鋼原料技術"
+  },
+  {
+   "date": "2026-12-27",
+   "url": "https://impakter.com/waste-to-energys-triple-promise-less-methane-recovered-metals-and-pfas-destruction/",
+   "title": "Waste-to-Energy’s Triple Promise: Less Methane, Recovered Metals, and PFAS Destruction",
+   "event_key": "WtE廢棄物發電效益"
   }
  ]
 }
