@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-29",
+ "last_sent_date": "2026-12-30",
  "sent": [
   {
    "date": "2026-12-11",
@@ -510,6 +510,24 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTGhuc3ZSZmtUZDdkbjRoQldFV19ibWpnSFhzdi1tamk3U0xBMmN0T2xSTTI5OXRmQ3h0a1pqeXZYUzVLak8tWmNnZjF1d0daNmV1dHVuQ3dSbnZXMVd3M3FhRU95WDlkbXV4QjB2aThJWjlVdFN3QVNvSDJxdkVBbElaVi1aeGtPdmdvS2JnSDQtdTF0c1VwVENjZ3U?oc=5",
    "title": "Lead in Buffalo’s soil: 5 things to know about the risks and the EPA investigation",
    "event_key": "水牛城土壤鉛調查"
+  },
+  {
+   "date": "2026-12-30",
+   "url": "https://www.mining.com/peru-smelter-pollution-plaintiffs-secure-150-million-payout-after-two-decade-legal-battle/",
+   "title": "Peru smelter pollution plaintiffs secure $150 million payout after two-decade legal battle",
+   "event_key": "秘魯冶煉廠鉛污染和解"
+  },
+  {
+   "date": "2026-12-30",
+   "url": "https://www.epa.gov/toxics-release-inventory-tri-program/dioxin-and-dioxin-compounds-toxic-equivalency-information",
+   "title": "Dioxin and Dioxin-Like Compounds Toxic Equivalency Information",
+   "event_key": "美EPA修訂戴奧辛申報規定"
+  },
+  {
+   "date": "2026-12-30",
+   "url": "https://www.msn.com/en-us/money/general/oregon-residents-demand-removal-of-park-soil-with-dioxin-levels-at-18-times-the-public-health-benchmark/ar-AA2kwu4B",
+   "title": "Oregon residents demand removal of park soil with dioxin levels at 18 times the public health benchmark",
+   "event_key": "奧勒岡公園戴奧辛超標"
   }
  ]
 }
