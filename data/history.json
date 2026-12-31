@@ -1,5 +1,5 @@
 {
- "last_sent_date": "2026-12-30",
+ "last_sent_date": "2026-12-31",
  "sent": [
   {
    "date": "2026-12-11",
@@ -528,6 +528,42 @@
    "url": "https://www.msn.com/en-us/money/general/oregon-residents-demand-removal-of-park-soil-with-dioxin-levels-at-18-times-the-public-health-benchmark/ar-AA2kwu4B",
    "title": "Oregon residents demand removal of park soil with dioxin levels at 18 times the public health benchmark",
    "event_key": "奧勒岡公園戴奧辛超標"
+  },
+  {
+   "date": "2026-12-31",
+   "url": "https://e-info.org.tw/node/244257",
+   "title": "2027元旦禁廚餘養豬懶人包：每日200噸進焚化掩埋 去化進度與爭議一次看",
+   "event_key": "廚餘焚化戴奧辛風險"
+  },
+  {
+   "date": "2026-12-31",
+   "url": "https://tw.news.yahoo.com/%E7%92%B0%E5%A2%83%E9%83%A8%E6%93%AC%E4%BF%AE%E6%B3%95%E6%93%B4%E5%A4%A7%E7%A9%BA%E6%B1%A1%E7%AE%A1%E5%88%B6-%E5%A2%9E%E8%8B%AF%E9%A7%A2%E8%8A%98%E7%AD%8931%E9%A0%85%E6%9C%89%E5%AE%B3%E7%89%A9-064530977.html",
+   "title": "環境部擬修法擴大空污管制 增苯駢芘等31項有害物",
+   "event_key": "固定源增列苯駢芘"
+  },
+  {
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ES1RrNjE4NFEyYnF1TlRzQnFTWWZXXy14LTVtUlRjdElKN1hpQXotUXpDbmhqMzluRXFCNXlNN2NPNjVKa0FJWnQzS1ZfMWtWa1lMMERkeXlsTG5nMURF?oc=5",
+   "title": "正修科大助印尼建首座戴奧辛實驗室- 日報",
+   "event_key": "正修助印尼建戴奧辛實驗室"
+  },
+  {
+   "date": "2026-12-31",
+   "url": "https://bioengineer.org/pah-risks-concentrate-near-portugals-former-cabo-mondego-industrial-complex/",
+   "title": "PAH Risks Concentrate Near Portugal’s Former Cabo Mondego Industrial Complex",
+   "event_key": "舊工業區PAH土壤風險"
+  },
+  {
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblVFQWtKNjhTbV8wRkhJTE9ROXk1UlBsMXAyNFlCcm8tQUc1Y3d0TUVqTkJpbUJHZFc1SGZITVIyaTh5d2xLbTZ2VW9JZ3ZaMUltaXd0OG5XOFM5Sm96N0EtVXJRX0xIUDlVNTM0aUp4Yk1rTXBqN1dyUGNiMjUtWWMtU1dFQ0RYLWFSTG5zX3FmcFFfMjU0?oc=5",
+   "title": "Bor River Sediments Show Copper Enrichment and Arsenic-Linked Risks",
+   "event_key": "博爾河沉積物重金屬風險"
+  },
+  {
+   "date": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnM5MVl0a3E4RlU4aHU5U0JULWNLVzIyNy15cDZnWDY1WEZHSm05SFhUb3hScVlJVDRkdWtzLW85bXp1Wm42eDhvcTI1SFJ3T0JNaUpTcGVuTUZKbEN3YU5sQ3dPZ3NkYlVDRm40LTdWeU5zeU5XdldXTlBMWWRvZXlxX0p1X2V0Q1BnVUJ1Y2s5ZTZvcVJfTFo0NElFNGI4dTM1RTJMYm1sN182?oc=5",
+   "title": "Heavy metal pollution persists in western Colorado’s high country",
+   "event_key": "科羅拉多高山重金屬污染"
   }
  ]
 }
